@@ -1,11 +1,9 @@
-&lt;urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"&gt;
-  &lt;url&gt;
-    &lt;loc&gt;https://vedantsolanki.vercel.app/&lt;/loc&gt;
-  &lt;/url&gt;
-  &lt;url&gt;
-    &lt;loc&gt;https://vedantsolanki.vercel.app/auto-reply-180.html&lt;/loc&gt;
-  &lt;/url&gt;
-  &lt;url&gt;
-    &lt;loc&gt;https://vedantsolanki.vercel.app/ai-website-security-assistant.html&lt;/loc&gt;
-  &lt;/url&gt;
-&lt;/urlset&gt;
+Here is the XML declaration for UTF-8 encoding.
+Here is the urlset opening tag with sitemap namespace.
+    Here is a URL entry.
+      Here is the location URL.
+    Here is another URL entry.
+      Here is the location URL.
+    Here is another URL entry.
+      Here is the location URL.
+Here is the closing urlset tag.
