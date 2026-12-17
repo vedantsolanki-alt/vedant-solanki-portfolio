@@ -1,9 +1,6 @@
-Here is the XML declaration
-Here is the urlset opening tag with sitemap namespace.
-    Here is a URL entry.
-      Here is the location URL.
-    Here is another URL entry.
-      Here is the location URL.
-    Here is another URL entry.
-      Here is the location URL.
-Here is the closing urlset tag.
+Select All?>
+  urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  https://vedantsolanki.vercel.app/
+  https://vedantsolanki.vercel.app/auto-reply-180.html
+  https://vedantsolanki.vercel.app/ai-website-security-assistant.html
+/urlset
