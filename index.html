@@ -157,10 +157,36 @@ footer{padding:31px 0;font-size:9px;letter-spacing:1.2px}
 @media(max-width:420px){nav a:nth-child(2){display:none}.skills-grid{grid-template-columns:1fr}.detail{padding:15px}.hero h1{font-size:58px}.marquee{font-size:8px}.project-card h3{font-size:32px}}
 @media(prefers-reduced-motion:reduce){.project-card,.skill,.photo-frame{transition:none!important}}
 
+
+/* Natural portrait presentation: preserve the supplied photo without stylized filters */
+.photo-stage{perspective:none;width:min(100%,420px);margin:0;justify-self:end}
+.photo-frame{border:0;border-radius:2px;background:#e8ebf0;box-shadow:0 18px 42px rgba(8,21,43,.13);transform:none;transition:box-shadow .3s ease}
+.photo-stage:hover .photo-frame{transform:none;box-shadow:0 22px 48px rgba(8,21,43,.17)}
+.portrait-stack{aspect-ratio:400/444;background:#e9edf1}
+.portrait-slice{object-fit:fill;filter:none!important;transform:none!important}
+.photo-caption{background:var(--white);color:var(--ink)}
+.floating-note{left:-18px;bottom:82px}
+.nav-tools{display:flex;align-items:center;gap:12px}
+.theme-toggle{display:inline-flex;align-items:center;gap:8px;padding:10px 12px;background:transparent;border:1px solid var(--line);color:var(--ink);font:700 9px Arial,sans-serif;letter-spacing:1px;cursor:pointer;white-space:nowrap;transition:background .2s,border-color .2s}
+.theme-toggle:hover{border-color:var(--blue);background:var(--blue-soft)}
+.theme-icon{font-size:15px;line-height:1}
+body[data-theme="bw"]{--paper:#f5f5f5;--white:#fff;--ink:#080808;--muted:#555;--line:#cfcfcf;--blue:#111;--blue-soft:#e9e9e9;--navy:#050505;--shadow:0 18px 48px rgba(0,0,0,.12);background:#f5f5f5;color:#080808;filter:grayscale(1)}
+body[data-theme="bw"] .hero:before{background:linear-gradient(125deg,#fff,#ededed);border-color:#fff}
+body[data-theme="bw"] .hero:after{border-color:#999}
+body[data-theme="bw"] .eyebrow,body[data-theme="bw"] .hero h1 span,body[data-theme="bw"] .section-head h2 span,body[data-theme="bw"] .block h2 span,body[data-theme="bw"] .detail small,body[data-theme="bw"] .skill small,body[data-theme="bw"] .project-type,body[data-theme="bw"] .social small{color:#111}
+body[data-theme="bw"] .projects,body[data-theme="bw"] .contact{background:#e8e8e8}
+body[data-theme="bw"] .project-card.primary,body[data-theme="bw"] .journey,body[data-theme="bw"] .floating-note{background:#080808;color:#fff}
+body[data-theme="bw"] .project-card.primary p,body[data-theme="bw"] .timeline p{color:#ddd}
+body[data-theme="bw"] .btn{background:#080808;border-color:#080808;color:#fff}
+body[data-theme="bw"] .btn.secondary{background:transparent;color:#080808;border-color:#777}
+body[data-theme="bw"] .theme-toggle{background:#080808;color:#fff;border-color:#080808}
+@media(max-width:760px){.nav-tools{gap:7px}.theme-toggle{padding:8px;font-size:8px}.nav-cta{padding:8px 9px}.photo-stage{justify-self:start;width:min(100%,390px);margin-left:10px}}
+@media(max-width:420px){.theme-label{display:none}.nav-tools{gap:6px}}
+
 </style>
 </head>
 <body>
-<header><div class="nav wrap"><a class="brand" href="#home">VEDANT<span>.</span></a><nav aria-label="Main navigation"><a href="#intro">Intro</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a></nav><a class="nav-cta" href="#contact">LET'S CONNECT ↗</a></div></header>
+<header><div class="nav wrap"><a class="brand" href="#home">VEDANT<span>.</span></a><nav aria-label="Main navigation"><a href="#intro">Intro</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a></nav><div class="nav-tools"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to black and white theme" aria-pressed="false"><span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">B&W MODE</span></button><a class="nav-cta" href="#contact">LET'S CONNECT ↗</a></div></div></header>
 <main id="home">
 <section class="hero wrap">
 <div>
@@ -208,5 +234,27 @@ footer{padding:31px 0;font-size:9px;letter-spacing:1.2px}
 <section class="block wrap" id="contact"><div class="contact"><p class="eyebrow">05 / CONTACT</p><h2>Let's build something<br>worth <span>remembering.</span></h2><p>For collaborations, projects and professional conversations, connect with me.</p><div class="socials"><a class="social" href="https://www.linkedin.com/in/vedant-s-3a8000357/" target="_blank" rel="noopener"><small>LINKEDIN</small><strong>Connect professionally ↗</strong></a><a class="social" href="https://www.instagram.com/vedant.solanki_/" target="_blank" rel="noopener"><small>INSTAGRAM</small><strong>@vedant.solanki_ ↗</strong></a><a class="social" href="https://github.com/vedantsolanki-alt" target="_blank" rel="noopener"><small>GITHUB</small><strong>View my work ↗</strong></a></div><p>Email: <a href="mailto:vedantsolanki141@gmail.com">vedantsolanki141@gmail.com</a></p></div></section>
 </main>
 <footer class="wrap"><a class="brand" href="#home">VEDANT<span>.</span></a><span>© <span id="year"></span> VEDANT SOLANKI</span><span>VADODARA, GUJARAT, INDIA</span></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+(function(){
+ const button=document.getElementById('themeToggle');
+ const body=document.body;
+ function setTheme(theme){
+  body.dataset.theme=theme;
+  const bw=theme==='bw';
+  button.setAttribute('aria-pressed',String(bw));
+  button.setAttribute('aria-label',bw?'Switch to colour theme':'Switch to black and white theme');
+  button.querySelector('.theme-icon').textContent=bw?'◑':'◐';
+  button.querySelector('.theme-label').textContent=bw?'COLOUR MODE':'B&W MODE';
+ }
+ let saved='colour';
+ try{saved=localStorage.getItem('vedant-portfolio-theme')||'colour'}catch(e){}
+ setTheme(saved);
+ button.addEventListener('click',function(){
+  const next=body.dataset.theme==='bw'?'colour':'bw';
+  setTheme(next);
+  try{localStorage.setItem('vedant-portfolio-theme',next)}catch(e){}
+ });
+})();
+</script>
 </body></html>
