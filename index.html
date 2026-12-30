@@ -326,6 +326,41 @@ body[data-theme="light"] .journey{background:#101d35}body[data-theme="light"] .c
 body[data-theme="light"] .contact h2,body[data-theme="light"] .social strong{color:#151a23}body[data-theme="light"] .contact p{color:#5e6874}
 @media(max-width:760px){.hero{padding:55px 0;gap:36px}.hero h1{font-size:clamp(60px,13vw,82px);letter-spacing:-4px}.hero h1 span{letter-spacing:-3px}.photo-stage{width:min(88%,390px);margin-left:7%;justify-self:start}.hero:before{width:100%;height:58%;top:0;border-radius:0 70px 0 0}.project-card,.project-card:nth-child(n){background:#12111a}.hero-role{font-size:19px}}
 
+
+/* Match the approved homepage reference composition */
+.nav{height:82px}.brand{display:flex;align-items:center;gap:18px;font-size:0}
+.brand:before{content:"VS";font-size:34px;line-height:1;font-weight:900;letter-spacing:-3px;color:#fff}
+.brand:after{content:"";height:42px;width:1px;background:rgba(255,255,255,.35)}
+nav{gap:clamp(16px,3.4vw,46px);font-size:14px;color:#eee9f5}
+nav a:first-child{color:#bd91ff;position:relative}
+nav a:first-child:after{content:"";position:absolute;left:0;right:0;bottom:-12px;height:2px;background:#a56bff}
+.nav-cta{border-color:#a56bff;border-radius:99px;padding:11px 20px;font-size:12px;color:#fff}
+.hero{position:relative;isolation:isolate;grid-template-columns:minmax(0,1.1fr) minmax(330px,.9fr);min-height:calc(100svh - 82px);padding:58px 0 56px;gap:4%;overflow:hidden}
+.hero:before{content:"";position:absolute;z-index:-1;inset:-8% 42% -8% -20%;border-radius:0 0 48% 0;background:radial-gradient(ellipse at 45% 45%,rgba(92,34,165,.14),transparent 65%);border:0}
+.hero:after{content:"";position:absolute;z-index:-1;right:-24%;bottom:3%;width:68%;height:42%;border:2px solid rgba(142,68,255,.62);border-left:0;border-top:0;border-radius:0 0 60% 0;transform:rotate(-13deg);pointer-events:none}
+.hero .eyebrow{display:inline-flex;align-items:center;gap:10px;border:1px solid #51465d;border-radius:99px;padding:8px 15px;background:rgba(16,14,22,.7);color:#eee9f5;font-size:12px;letter-spacing:.1px;text-transform:none}
+.hero .eyebrow:before{content:"";width:10px;height:10px;border-radius:50%;background:#a56bff;box-shadow:0 0 16px #a56bff}
+.hero h1{font-size:clamp(58px,7.4vw,98px);line-height:.96;letter-spacing:-5.5px;margin:22px 0 12px}
+.hero h1 span{background:linear-gradient(100deg,#a56bff,#7130df);background-clip:text;-webkit-background-clip:text;color:transparent}
+.hero-role{display:none}
+.hero-tagline{font-size:clamp(23px,2.7vw,35px);font-weight:700;letter-spacing:-1px;color:#f3eff8;margin:0 0 18px}
+.hero-tagline:after{content:"";display:block;width:45%;height:3px;margin-top:12px;background:linear-gradient(90deg,#a56bff,transparent);border-radius:5px}
+.lead{font-size:clamp(15px,1.35vw,18px);line-height:1.6;color:#d1cad9;max-width:520px}
+.actions{margin-top:26px;gap:14px}
+.btn{border-radius:99px;padding:14px 22px;font-size:13px;letter-spacing:0;text-transform:none}
+.actions .btn:after{content:"→";font-size:21px;margin-left:8px}
+.social-icon{width:auto;height:auto;padding:13px 22px;border-radius:99px;font-size:13px;font-weight:600}
+.hero-skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px;max-width:620px}
+.hero-skills span{display:inline-flex;align-items:center;gap:8px;border:1px solid #51465d;border-radius:99px;background:rgba(14,13,19,.76);padding:8px 13px;color:#eee9f5;font-size:12px;line-height:1.2}
+.hero-meta{margin-top:22px;font-size:10px;letter-spacing:1.3px}
+.photo-stage{width:100%;max-width:490px;justify-self:end;margin:0;position:relative;z-index:1}
+.photo-frame{position:relative;border:0;border-radius:28px 28px 8px 8px;background:transparent;box-shadow:none;overflow:visible}
+.portrait-stack{height:min(64vw,620px);min-height:430px;border-radius:28px 28px 8px 8px;overflow:hidden;box-shadow:0 28px 80px rgba(0,0,0,.48);background:linear-gradient(145deg,#171020,#07070b)}
+.portrait-slice{filter:saturate(.94) contrast(1.02)}
+.photo-caption{position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;gap:12px;padding:15px 18px;border-radius:0 0 8px 8px;background:linear-gradient(0deg,rgba(8,7,12,.95),rgba(8,7,12,.3));border:0}
+.photo-caption span:first-child{font-weight:700}.photo-caption span:last-child{color:#c69cff}
+@media(max-width:760px){.nav{height:68px}.brand:before{font-size:28px}.brand:after{height:32px}nav{gap:12px;font-size:11px}.nav-cta{display:none}.hero{min-height:auto;grid-template-columns:1fr;padding:45px 0 50px;gap:28px}.hero h1{font-size:clamp(54px,12vw,76px);letter-spacing:-3.5px}.hero-tagline{font-size:25px}.hero-skills{gap:8px}.hero-skills span{font-size:11px;padding:7px 10px}.photo-stage{max-width:430px;justify-self:center}.portrait-stack{height:112vw;max-height:560px;min-height:360px}.hero:after{width:90%;right:-28%;bottom:2%}}
+
 </style>
 <meta name="google-site-verification" content="LSUb9ja288sYm6yfgVwlMjuMcKYj7pchk63dCqUHqvA">
 </head>
@@ -340,6 +375,7 @@ body[data-theme="light"] .contact h2,body[data-theme="light"] .social strong{col
 <p class="hero-tagline">Build. Lead. Learn.</p>
 <p class="lead">I turn ideas into meaningful digital work, lead projects and collaborate with people to create practical solutions through <strong>vr hub agency</strong>.</p>
 <div class="actions"><a class="btn" href="#projects">VIEW MY PROJECTS ↗</a><a class="social-icon" href="https://www.linkedin.com/in/vedant-s-3a8000357/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a class="social-icon" href="https://www.instagram.com/vedant.solanki_/" target="_blank" rel="noopener" aria-label="Instagram">◎</a></div>
+<div class="hero-skills" aria-label="Core skills"><span>↗ Digital Marketing</span><span>‹ › Web Development</span><span>▦ AI & Technology</span><span>♧ Business Strategy</span><span>♙ Team Leadership</span></div>
 <p class="hero-meta">VADODARA, GUJARAT, INDIA · DIGITAL PROJECTS · TECHNOLOGY</p>
 </div>
 <div class="photo-stage"><div class="photo-frame"><div class="portrait-stack" role="img" aria-label="Vedant Solanki wearing a navy blazer and white shirt"><img class="portrait-slice" src="./vedant-portrait-1.webp" alt="Vedant Solanki" fetchpriority="high"><img class="portrait-slice" src="./vedant-portrait-2.webp" alt="" aria-hidden="true"><img class="portrait-slice" src="./vedant-portrait-3.webp" alt="" aria-hidden="true"><img class="portrait-slice" src="./vedant-portrait-4.webp" alt="" aria-hidden="true"></div><div class="photo-caption"><span>Vedant Solanki</span><span>Founder & Owner</span></div></div></div>
