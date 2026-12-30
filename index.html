@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#08090d">
-<meta name="description" content="Vedant Solanki, founder of vr hub agency in Vadodara. Explore his projects, leadership, business journey and frontend development work.">
+<meta name="description" content="Vedant Solanki is the Founder & Owner of vr hub agency in Vadodara, Gujarat. Explore his business projects, leadership, digital work and frontend development journey.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://vedantsolanki.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Vedant Solanki | Founder & Owner of vr hub agency">
-<meta property="og:description" content="Explore the projects, work and journey of Vedant Solanki, Founder & Owner of vr hub agency, Vadodara.">
+<meta property="og:description" content="Meet Vedant Solanki, Founder & Owner of vr hub agency in Vadodara, Gujarat. Explore his business projects, leadership, technology interests and professional journey.">
 <meta property="og:url" content="https://vedantsolanki.vercel.app/">
 <meta property="og:site_name" content="Vedant Solanki">
 <meta name="twitter:card" content="summary_large_image">
@@ -361,11 +361,132 @@ nav a:first-child:after{content:"";position:absolute;left:0;right:0;bottom:-12px
 .photo-caption span:first-child{font-weight:700}.photo-caption span:last-child{color:#c69cff}
 @media(max-width:760px){.nav{height:68px}.brand:before{font-size:28px}.brand:after{height:32px}nav{gap:12px;font-size:11px}.nav-cta{display:none}.hero{min-height:auto;grid-template-columns:1fr;padding:45px 0 50px;gap:28px}.hero h1{font-size:clamp(54px,12vw,76px);letter-spacing:-3.5px}.hero-tagline{font-size:25px}.hero-skills{gap:8px}.hero-skills span{font-size:11px;padding:7px 10px}.photo-stage{max-width:430px;justify-self:center}.portrait-stack{height:112vw;max-height:560px;min-height:360px}.hero:after{width:90%;right:-28%;bottom:2%}}
 
+
+/* Responsive quality pass: phone, tablet and desktop */
+html{scroll-padding-top:118px;overflow-x:clip}
+body{overflow-x:clip;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%}
+.wrap{width:min(1180px,calc(100% - 64px))}
+header{z-index:100}
+.nav{min-width:0}
+.nav nav{min-width:0}
+.nav nav a{white-space:nowrap}
+.nav-tools{display:flex;align-items:center;gap:12px}
+.theme-toggle{display:inline-flex;align-items:center;gap:8px;border-radius:99px;padding:9px 13px;font:inherit;font-size:10px;font-weight:700;letter-spacing:.4px;cursor:pointer}
+.nav-cta{white-space:nowrap}
+.hero{min-height:min(760px,calc(100svh - 82px));padding-block:clamp(48px,6vw,84px);grid-template-columns:minmax(0,1.08fr) minmax(300px,.88fr);gap:clamp(28px,5vw,72px)}
+.hero>div:first-child{min-width:0;position:relative;z-index:2}
+.hero h1{overflow-wrap:normal}
+.lead{max-width:56ch}
+.actions .btn{min-height:48px}
+.hero-skills span{white-space:nowrap}
+.photo-stage{width:100%;max-width:460px}
+.portrait-stack{aspect-ratio:4/4.6;height:auto;min-height:0}
+.portrait-slice{object-fit:cover;object-position:center 34%}
+.photo-caption{font-size:11px;letter-spacing:.4px}
+section.block{scroll-margin-top:105px}
+.section-head{align-items:flex-end}
+.project-card,.skill,.detail{min-width:0}
+.project-card h3,.skill h3{overflow-wrap:anywhere}
+.project-link{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:10px 14px}
+.social{min-width:0}
+.social strong{overflow-wrap:anywhere}
+footer{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-block:22px}
+a:focus-visible,button:focus-visible{outline:3px solid #bd91ff;outline-offset:4px}
+@media(min-width:761px) and (max-width:1050px){
+ .wrap{width:calc(100% - 52px)}
+ .nav{gap:14px}.nav nav{gap:18px;font-size:12px}.nav-cta{padding:9px 12px}
+ .hero{grid-template-columns:minmax(0,1fr) minmax(280px,.82fr);gap:30px}
+ .hero h1{font-size:clamp(56px,7vw,76px)}
+ .hero-skills{gap:7px}.hero-skills span{font-size:11px;padding:7px 10px}
+}
+@media(max-width:760px){
+ html{scroll-padding-top:112px}
+ .wrap{width:calc(100% - 36px)}
+ header{position:sticky}
+ .nav{height:auto;min-height:66px;display:grid;grid-template-columns:1fr auto;gap:10px 12px;padding-block:10px}
+ .brand{grid-column:1;grid-row:1;gap:10px}
+ .brand:before{font-size:28px}
+ .brand:after{height:30px}
+ .nav-tools{grid-column:2;grid-row:1;gap:8px}
+ .theme-toggle{width:40px;height:40px;justify-content:center;padding:0;font-size:17px}
+ .theme-toggle .theme-label{display:none}
+ .nav-cta{display:none}
+ .nav nav{grid-column:1/-1;grid-row:2;display:flex;justify-content:space-between;gap:clamp(8px,3vw,18px);width:100%;padding:2px 0 5px;font-size:clamp(10px,2.8vw,12px);overflow-x:auto;scrollbar-width:none}
+ .nav nav::-webkit-scrollbar{display:none}
+ .nav nav a{padding:4px 0}
+ .nav nav a:first-child:after{bottom:-3px}
+ .hero{display:flex;flex-direction:column;align-items:stretch;gap:28px;min-height:0;padding:42px 0 38px}
+ .hero>div:first-child{width:100%}
+ .hero .eyebrow{font-size:10px;max-width:100%;letter-spacing:.2px}
+ .hero h1{font-size:clamp(52px,12.6vw,76px);line-height:.98;letter-spacing:-3.8px;margin:20px 0 12px}
+ .hero h1 span{letter-spacing:-3.8px}
+ .hero-tagline{font-size:clamp(22px,6vw,29px);margin-bottom:12px}
+ .lead{font-size:15px;line-height:1.65}
+ .actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+ .actions .btn{padding:12px 10px;min-height:48px;font-size:11px;white-space:normal;text-align:center}
+ .actions .btn:after{margin-left:4px}
+ .hero-skills{margin-top:17px;gap:7px}
+ .hero-skills span{font-size:10px;padding:7px 9px;white-space:normal}
+ .hero-meta{font-size:9px;line-height:1.7;letter-spacing:1px;margin-top:16px}
+ .photo-stage{width:min(100%,420px);max-width:none;justify-self:center;margin:0 auto}
+ .photo-frame{transform:none;border-radius:22px}
+ .portrait-stack{width:100%;height:auto;aspect-ratio:4/4.5;min-height:0;border-radius:20px;box-shadow:0 18px 50px rgba(0,0,0,.35)}
+ .portrait-slice{height:25%;flex-basis:25%;object-fit:cover;object-position:center 35%}
+ .photo-caption{padding:12px 14px;font-size:10px}
+ .floating-note{left:-5px;bottom:60px;padding:9px 11px;font-size:9px}
+ .marquee{justify-content:center;gap:10px;padding:13px 0;font-size:9px;letter-spacing:.8px}
+ section.block{padding:58px 0}
+ .section-head{display:block;margin-bottom:22px}
+ .section-head h2,.block h2{font-size:clamp(34px,9vw,46px);letter-spacing:-1.8px}
+ .section-head>.intro-copy{margin-top:14px}
+ .intro-grid{grid-template-columns:1fr;gap:22px}
+ .intro-copy{font-size:14px;line-height:1.75}
+ .details{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .detail{padding:13px 12px}
+ .detail strong{font-size:12px;line-height:1.4}
+ .detail small{font-size:8px}
+ .projects .section-head{display:block}
+ .project-grid{grid-template-columns:1fr;gap:12px;margin-top:22px}
+ .project-card,.project-card:nth-child(n){min-height:0;padding:21px 18px}
+ .project-card h3{font-size:26px;line-height:1.15}
+ .project-card p{font-size:13px;line-height:1.65}
+ .project-actions{flex-wrap:wrap;gap:8px}
+ .project-link{font-size:9px;min-height:38px}
+ .skills-grid{grid-template-columns:1fr;gap:10px}
+ .skill{padding:19px}
+ .skill h3{font-size:21px}
+ .journey .block{padding:58px 0}
+ .timeline{margin-top:24px}
+ .timeline article{grid-template-columns:90px minmax(0,1fr);gap:14px;padding:17px 0}
+ .timeline time{font-size:9px;letter-spacing:.5px}
+ .timeline h3{font-size:16px;line-height:1.35}
+ .timeline p{font-size:12px;line-height:1.6}
+ .contact{padding:24px 18px}
+ .contact h2{font-size:clamp(32px,8.5vw,43px);letter-spacing:-1.6px}
+ .contact>p{font-size:13px}
+ .socials{grid-template-columns:1fr;gap:9px}
+ .social{padding:13px}
+ footer{font-size:9px;justify-content:center;text-align:center;gap:10px}
+}
+@media(max-width:380px){
+ .wrap{width:calc(100% - 28px)}
+ .hero h1{font-size:50px;letter-spacing:-3px}
+ .actions{grid-template-columns:1fr}
+ .details{grid-template-columns:1fr 1fr}
+ .detail strong{font-size:11px}
+ .timeline article{grid-template-columns:76px minmax(0,1fr);gap:10px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
+
 </style>
 <meta name="google-site-verification" content="LSUb9ja288sYm6yfgVwlMjuMcKYj7pchk63dCqUHqvA">
 </head>
 <body>
-<header><div class="nav wrap"><a class="brand" href="#home">VEDANT<span>.</span></a><nav aria-label="Main navigation"><a href="#intro">Intro</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#journey">Journey</a></nav><div class="nav-tools"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">DARK MODE</span></button><a class="nav-cta" href="#contact">LET'S CONNECT ↗</a></div></div></header>
+<header><div class="nav wrap"><a class="brand" href="#home">VEDANT<span>.</span></a><nav aria-label="Main navigation"><a href="#home">Home</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#intro">About</a><a href="#contact">Contact</a></nav><div class="nav-tools"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" aria-pressed="false"><span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">DARK MODE</span></button><a class="nav-cta" href="#contact">LET'S CONNECT ↗</a></div></div></header>
 <main id="home">
 <section class="hero wrap">
 <div>
@@ -373,8 +494,8 @@ nav a:first-child:after{content:"";position:absolute;left:0;right:0;bottom:-12px
 <h1>Vedant<br><span>Solanki.</span></h1>
 <p class="hero-role">Founder & Owner <i>|</i> <strong>vr hub agency</strong></p>
 <p class="hero-tagline">Build. Lead. Learn.</p>
-<p class="lead">I turn ideas into meaningful digital work, lead projects and collaborate with people to create practical solutions through <strong>vr hub agency</strong>.</p>
-<div class="actions"><a class="btn" href="#projects">VIEW MY PROJECTS ↗</a><a class="social-icon" href="https://www.linkedin.com/in/vedant-s-3a8000357/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a><a class="social-icon" href="https://www.instagram.com/vedant.solanki_/" target="_blank" rel="noopener" aria-label="Instagram">◎</a></div>
+<p class="lead">I’m Vedant Solanki, Founder & Owner of <strong>vr hub agency</strong> in Vadodara, Gujarat. I work across business strategy, digital projects, client relationships and emerging technology.</p>
+<div class="actions"><a class="btn" href="#projects">View My Projects</a><a class="btn secondary" href="#contact">Let’s Connect</a></div>
 <div class="hero-skills" aria-label="Core skills"><span>↗ Digital Marketing</span><span>‹ › Web Development</span><span>▦ AI & Technology</span><span>♧ Business Strategy</span><span>♙ Team Leadership</span></div>
 <p class="hero-meta">VADODARA, GUJARAT, INDIA · DIGITAL PROJECTS · TECHNOLOGY</p>
 </div>
