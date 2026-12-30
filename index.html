@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#08090d">
+<meta name="theme-color" content="#f3f0e8">
 <meta name="description" content="Vedant Solanki, Founder & Owner of vr hub agency in Vadodara, Gujarat. Explore his projects, leadership, digital work and professional journey.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://vedantsolanki.vercel.app/">
@@ -682,6 +682,192 @@ body[data-theme="dark"] footer{color:#a4aaad}
  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
 
+
+/* Quiet, editorial finishing layer */
+:root{
+ --paper:#f3f0e8;--white:#fbfaf6;--ink:#222b34;--muted:#626c75;
+ --line:#dedbd2;--blue:#314e68;--blue-soft:#e8edf0;--navy:#263c52;
+ --shadow:0 8px 24px rgba(32,42,52,.07)
+}
+html,body{font-family:Arial,Helvetica,sans-serif}
+body{background:var(--paper)!important;background-image:none!important;color:var(--ink)}
+header{background:rgba(243,240,232,.97)!important;border-color:var(--line)!important}
+.brand{color:var(--ink)!important}
+.brand:before,.brand:after{content:none!important;display:none!important}
+nav{color:#48545e!important}
+nav a:first-child{color:var(--blue)!important}
+nav a:first-child:after{content:none!important;display:none!important}
+.nav-cta{color:var(--ink)!important;border-color:#aeb5b7!important;background:transparent!important;border-radius:3px!important}
+.theme-toggle{color:var(--ink)!important;border-color:#c9c6be!important;background:transparent!important;border-radius:3px!important}
+.hero{
+ background:transparent!important;
+ border-bottom:1px solid var(--line);
+ min-height:620px!important;
+ padding:64px 0 56px!important;
+ overflow:visible!important;
+}
+.hero:before,.hero:after,.rule:before,.rule:after,.marquee:before,.marquee:after,
+.projects:before,.projects:after,.journey:before,.journey:after,.contact:before,.contact:after{
+ content:none!important;display:none!important;border:0!important;box-shadow:none!important
+}
+.hero .eyebrow{
+ padding:0!important;border:0!important;border-radius:0!important;background:none!important;
+ color:var(--blue)!important;font:700 10px/1.5 Arial,Helvetica,sans-serif!important;
+ letter-spacing:1.05px!important;text-transform:uppercase!important
+}
+.hero .eyebrow:before{content:none!important;display:none!important}
+.hero h1{font:500 clamp(58px,7vw,84px)/1.02 Georgia,"Times New Roman",serif!important;letter-spacing:-1.9px!important;color:var(--ink)!important;margin:18px 0 14px!important}
+.hero h1 span{color:var(--blue)!important;background:none!important;-webkit-text-fill-color:currentColor!important;font:inherit!important}
+.hero-tagline{font:600 20px/1.4 Arial,Helvetica,sans-serif!important;letter-spacing:0!important;color:#333e48!important;margin:0 0 13px!important}
+.hero-tagline:after{content:none!important;display:none!important}
+.lead{font:15px/1.8 Arial,Helvetica,sans-serif!important;color:#4f5b64!important;max-width:54ch!important}
+.actions{margin-top:22px!important;gap:10px!important}
+.btn{border-radius:3px!important;min-height:45px!important;padding:11px 17px!important;background:var(--navy)!important;border:1px solid var(--navy)!important;color:#fff!important;box-shadow:none!important;font:600 11px/1.4 Arial,Helvetica,sans-serif!important;letter-spacing:.15px!important}
+.btn:after{content:none!important;display:none!important}
+.btn:hover{background:#1c3044!important;transform:translateY(-1px)!important;box-shadow:none!important}
+.btn.secondary{background:transparent!important;color:var(--ink)!important;border-color:#aeb5b7!important}
+.btn.secondary:hover{background:#e8e5dd!important}
+.hero-skills{gap:8px!important;margin-top:20px!important}
+.hero-skills span{background:transparent!important;border:1px solid #d2cfc6!important;border-radius:3px!important;color:#46525c!important;padding:7px 9px!important;font:11px/1.35 Arial,Helvetica,sans-serif!important}
+.hero-meta{font:600 9px/1.6 Arial,Helvetica,sans-serif!important;letter-spacing:.9px!important;color:#747c81!important;margin-top:17px!important}
+.photo-stage{position:relative!important;width:100%!important;max-width:440px!important;justify-self:end!important;align-self:stretch!important;margin:0!important;perspective:none!important;z-index:1}
+.photo-frame{position:relative!important;width:100%!important;height:100%!important;overflow:visible!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;transform:none!important}
+.photo-stage:hover .photo-frame{transform:none!important;box-shadow:none!important}
+.portrait-stack{
+ width:100%!important;height:100%!important;min-height:0!important;aspect-ratio:4/4.3!important;
+ display:flex!important;overflow:hidden!important;background:transparent!important;border-radius:0!important;box-shadow:none!important;
+ -webkit-mask-image:linear-gradient(to right,transparent 0%,#000 13%,#000 100%),linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);
+ -webkit-mask-composite:source-in;
+ mask-image:linear-gradient(to right,transparent 0%,#000 13%,#000 100%),linear-gradient(to bottom,#000 0%,#000 78%,transparent 100%);
+ mask-composite:intersect;
+}
+.portrait-stack:after{content:none!important;display:none!important}
+.portrait-slice{width:100%!important;height:25%!important;flex:0 0 25%!important;object-fit:cover!important;object-position:center 34%!important;filter:none!important;transform:none!important}
+.photo-caption{display:none!important}
+.floating-note{display:none!important}
+.rule,.marquee{display:none!important}
+section.block{padding:76px 0!important}
+.section-head h2,.block h2{font:500 clamp(38px,4.6vw,54px)/1.1 Georgia,"Times New Roman",serif!important;letter-spacing:-.8px!important;color:var(--ink)!important}
+.section-head h2 span,.block h2 span{font:inherit!important;color:var(--blue)!important}
+.intro-copy{font:15px/1.85 Arial,Helvetica,sans-serif!important;color:#505c65!important}
+.intro-copy p:first-child:first-letter{float:none!important;font:inherit!important;color:inherit!important;padding:0!important}
+.details{border:0!important;gap:9px!important}
+.detail{background:var(--white)!important;border:1px solid var(--line)!important;border-radius:3px!important;box-shadow:none!important;padding:15px 16px!important}
+.detail small,.skill small,.social small{color:var(--blue)!important;font:700 9px/1.5 Arial,Helvetica,sans-serif!important;letter-spacing:.8px!important}
+.detail strong{color:var(--ink)!important;font:600 13px/1.5 Arial,Helvetica,sans-serif!important}
+.projects{background:#ebe9e2!important}
+.project-card,.project-card:nth-child(n){background:var(--white)!important;color:var(--ink)!important;border:1px solid #ddd9d0!important;border-radius:3px!important;box-shadow:none!important;transform:none!important}
+.project-card.primary{background:#263c52!important;color:#fff!important;border-color:#263c52!important}
+.project-card p,.project-card:nth-child(n) p{color:#5e6870!important}
+.project-card.primary p{color:#dce2e7!important}
+.project-card h3{font:500 clamp(25px,2.7vw,33px)/1.2 Georgia,"Times New Roman",serif!important;letter-spacing:-.4px!important;color:inherit!important}
+.project-type,.project-card .project-type{background:#e8edf0!important;color:#314e68!important;border-radius:2px!important;font:700 9px/1.4 Arial,Helvetica,sans-serif!important;letter-spacing:.5px!important}
+.project-card.primary .project-type{background:#354d63!important;color:#eef2f4!important}
+.project-card:before,.project-card:after{content:none!important;display:none!important}
+.project-link,.project-card .project-link{background:none!important;border:0!important;border-bottom:1px solid #9daab2!important;border-radius:0!important;color:#314e68!important;padding:5px 0!important;font:600 10px/1.5 Arial,Helvetica,sans-serif!important}
+.project-card.primary .project-link{color:#fff!important;border-color:#bac6cf!important}
+.skills-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important;border:0!important}
+.skill{background:var(--white)!important;border:1px solid var(--line)!important;border-radius:3px!important;box-shadow:none!important;min-height:145px!important}
+.skill h3{font:500 19px/1.25 Georgia,"Times New Roman",serif!important;color:var(--ink)!important}
+.skill p{font:12px/1.7 Arial,Helvetica,sans-serif!important;color:#626c74!important}
+.journey{background:#263c52!important;color:#fff!important}
+.journey .eyebrow,.journey time{color:#d4dfe6!important}
+.journey h2,.journey h3{color:#fff!important}
+.journey h2 span{color:#d4dfe6!important}
+.timeline,.timeline article{border-color:#647585!important}
+.timeline h3{font:500 19px/1.35 Georgia,"Times New Roman",serif!important}
+.timeline p{font:13px/1.75 Arial,Helvetica,sans-serif!important;color:#e0e5e9!important}
+.contact{background:#ebe9e2!important;border:1px solid #ddd9d0!important;border-radius:3px!important;box-shadow:none!important;padding:38px!important}
+.contact h2{font:500 clamp(36px,4.4vw,52px)/1.1 Georgia,"Times New Roman",serif!important;color:var(--ink)!important}
+.contact h2 span{color:var(--blue)!important;font:inherit!important}
+.contact p{font:14px/1.75 Arial,Helvetica,sans-serif!important;color:#56616a!important}
+.social{border-color:#c9c6be!important}
+.social strong{font:600 13px/1.5 Arial,Helvetica,sans-serif!important;color:var(--ink)!important}
+footer{color:#727a80!important;font:10px/1.6 Arial,Helvetica,sans-serif!important;letter-spacing:.2px!important}
+/* Calm charcoal alternative theme */
+body[data-theme="dark"]{
+ color-scheme:dark!important;--paper:#191d20;--white:#22282c;--ink:#f1eee7;--muted:#b2b4b2;
+ --line:#394146;--blue:#becbd3;--blue-soft:#2c373d;--navy:#304454;
+ background:#191d20!important;color:#f1eee7!important;background-image:none!important
+}
+body[data-theme="dark"] header{background:rgba(25,29,32,.97)!important;border-color:#394146!important}
+body[data-theme="dark"] .brand,body[data-theme="dark"] nav{color:#f1eee7!important}
+body[data-theme="dark"] nav a:first-child{color:#becbd3!important}
+body[data-theme="dark"] .nav-cta,body[data-theme="dark"] .theme-toggle{color:#f1eee7!important;border-color:#57636b!important}
+body[data-theme="dark"] .hero{background:transparent!important;border-color:#394146!important}
+body[data-theme="dark"] .hero h1,body[data-theme="dark"] .hero-tagline{color:#f1eee7!important}
+body[data-theme="dark"] .hero h1 span{color:#becbd3!important;-webkit-text-fill-color:currentColor!important}
+body[data-theme="dark"] .hero .eyebrow,body[data-theme="dark"] .hero-meta{color:#becbd3!important}
+body[data-theme="dark"] .lead{color:#c9cdce!important}
+body[data-theme="dark"] .btn{background:#dce3e6!important;border-color:#dce3e6!important;color:#17232b!important}
+body[data-theme="dark"] .btn.secondary{background:transparent!important;color:#f1eee7!important;border-color:#75838b!important}
+body[data-theme="dark"] .hero-skills span{border-color:#49555b!important;color:#dce1e2!important}
+body[data-theme="dark"] .photo-frame,body[data-theme="dark"] .portrait-stack{background:transparent!important;box-shadow:none!important}
+body[data-theme="dark"] .section-head h2,body[data-theme="dark"] .block h2{color:#f1eee7!important}
+body[data-theme="dark"] .section-head h2 span,body[data-theme="dark"] .block h2 span{color:#becbd3!important}
+body[data-theme="dark"] .intro-copy{color:#c9cdce!important}
+body[data-theme="dark"] .detail,body[data-theme="dark"] .skill{background:#22282c!important;border-color:#394146!important}
+body[data-theme="dark"] .detail strong,body[data-theme="dark"] .skill h3{color:#f1eee7!important}
+body[data-theme="dark"] .detail small,body[data-theme="dark"] .skill small{color:#becbd3!important}
+body[data-theme="dark"] .projects{background:#1e2428!important}
+body[data-theme="dark"] .project-card,body[data-theme="dark"] .project-card:nth-child(n){background:#252d32!important;color:#f1eee7!important;border-color:#3b454a!important}
+body[data-theme="dark"] .project-card.primary{background:#10171c!important;border-color:#3b454a!important}
+body[data-theme="dark"] .project-card p,body[data-theme="dark"] .project-card:nth-child(n) p{color:#c0c6c8!important}
+body[data-theme="dark"] .project-type{background:#344148!important;color:#dce3e6!important}
+body[data-theme="dark"] .project-link{color:#d0dce1!important;border-color:#87969f!important}
+body[data-theme="dark"] .journey{background:#10171c!important}
+body[data-theme="dark"] .timeline,body[data-theme="dark"] .timeline article{border-color:#49565e!important}
+body[data-theme="dark"] .contact{background:#22282c!important;border-color:#394146!important}
+body[data-theme="dark"] .contact h2,body[data-theme="dark"] .social strong{color:#f1eee7!important}
+body[data-theme="dark"] .contact p{color:#c9cdce!important}
+body[data-theme="dark"] .social{border-color:#49555b!important}
+body[data-theme="dark"] footer{color:#adb4b7!important}
+@media(max-width:760px){
+ .wrap{width:calc(100% - 36px)!important}
+ .nav{height:auto!important;min-height:68px!important;display:grid!important;grid-template-columns:1fr auto!important;gap:8px 12px!important;padding:10px 0!important}
+ .brand{font-size:23px!important}
+ .nav-tools{grid-column:2;grid-row:1;gap:7px!important}
+ .theme-toggle{width:38px!important;height:38px!important;justify-content:center!important;padding:0!important}
+ .theme-label{display:none!important}
+ .nav nav{grid-column:1/-1;grid-row:2;display:flex!important;justify-content:space-between!important;gap:12px!important;width:100%!important;overflow-x:auto!important;scrollbar-width:none;font-size:11px!important}
+ .nav nav a:nth-child(n){display:inline!important}
+ .nav-cta{display:none!important}
+ .hero{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:20px!important;min-height:0!important;padding:35px 0 30px!important}
+ .hero h1{font-size:clamp(50px,12vw,68px)!important;line-height:1.04!important;letter-spacing:-1.4px!important}
+ .hero-tagline{font-size:18px!important}
+ .lead{font-size:14px!important;line-height:1.7!important}
+ .actions{display:flex!important;flex-wrap:wrap!important;gap:8px!important}
+ .actions .btn{flex:1 1 140px!important;min-height:44px!important;font-size:10px!important}
+ .hero-skills{gap:6px!important;margin-top:15px!important}
+ .hero-skills span{font-size:10px!important;padding:6px 8px!important}
+ .photo-stage{width:100%!important;max-width:420px!important;margin:0 auto!important;align-self:center!important}
+ .portrait-stack{height:auto!important;aspect-ratio:4/4.1!important;min-height:0!important}
+ .portrait-slice{height:25%!important;flex-basis:25%!important;object-fit:cover!important;object-position:center 34%!important}
+ .hero-meta{font-size:8px!important}
+ section.block{padding:52px 0!important}
+ .section-head{display:block!important;margin-bottom:20px!important}
+ .intro-grid{grid-template-columns:1fr!important;gap:18px!important}
+ .details{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+ .detail{padding:12px!important}
+ .detail strong{font-size:11px!important}
+ .project-grid{grid-template-columns:1fr!important;gap:10px!important}
+ .project-card,.project-card:nth-child(n){min-height:0!important;padding:19px!important}
+ .skills-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+ .skill{min-height:132px!important;padding:15px!important}
+ .skill h3{font-size:16px!important}
+ .timeline article{grid-template-columns:1fr!important;gap:6px!important}
+ .contact{padding:23px 16px!important}
+ .socials{grid-template-columns:1fr!important}
+ footer{justify-content:center!important;text-align:center!important}
+}
+@media(max-width:380px){
+ .wrap{width:calc(100% - 28px)!important}
+ .hero h1{font-size:48px!important}
+ .actions .btn{flex-basis:100%!important}
+ .details,.skills-grid{grid-template-columns:1fr!important}
+ .nav nav{gap:9px!important;font-size:10px!important}
+}
+
 </style>
 <meta name="google-site-verification" content="LSUb9ja288sYm6yfgVwlMjuMcKYj7pchk63dCqUHqvA">
 </head>
@@ -701,7 +887,7 @@ body[data-theme="dark"] footer{color:#a4aaad}
 </div>
 <div class="photo-stage"><div class="photo-frame"><div class="portrait-stack" role="img" aria-label="Vedant Solanki wearing a navy blazer and white shirt"><img class="portrait-slice" src="./vedant-portrait-1.webp" alt="Vedant Solanki" fetchpriority="high"><img class="portrait-slice" src="./vedant-portrait-2.webp" alt="" aria-hidden="true"><img class="portrait-slice" src="./vedant-portrait-3.webp" alt="" aria-hidden="true"><img class="portrait-slice" src="./vedant-portrait-4.webp" alt="" aria-hidden="true"></div><div class="photo-caption"><span>Vedant Solanki</span><span>Founder & Owner</span></div></div></div>
 </section>
-<div class="rule"><div class="marquee wrap"><span>Business Strategy</span><b>✳</b><span>Team Leadership</span><b>✳</b><span>Digital Projects</span><b>✳</b><span>Creative Execution</span></div></div>
+
 <section class="block wrap" id="intro">
 <p class="eyebrow">01 / INTRODUCTION</p><div class="section-head"><h2>A little about<br><span>Vedant.</span></h2></div>
 <div class="intro-grid"><div class="intro-copy"><p>I'm an 18-year-old entrepreneur and the Founder & Owner of <strong>vr hub agency</strong>, based in Vadodara, Gujarat. My work brings together business planning, team coordination, client communication and digital project execution.</p><p>I completed my two-year ITI course in Information & Communication Technology System Maintenance (ICTSM) after Class 10. I am currently pursuing <strong>BCA General, First Year</strong> at Sigma University, Vadodara.</p><p>I enjoy turning ideas into practical work, learning new technologies and building projects with a clear purpose. My current interests include frontend development, creative strategy, e-commerce and AI-assisted digital solutions.</p></div>
@@ -749,8 +935,8 @@ document.getElementById('year').textContent=new Date().getFullYear();
   button.querySelector('.theme-icon').textContent=dark?'☀':'☾';
   button.querySelector('.theme-label').textContent=dark?'LIGHT MODE':'DARK MODE';
  }
- let saved='dark';
- try{saved=localStorage.getItem('vedant-portfolio-theme')||'dark';if(saved==='bw')saved='dark';if(saved==='colour')saved='light'}catch(e){}
+ let saved='light';
+ try{saved=localStorage.getItem('vedant-portfolio-theme')||'light';if(saved==='bw')saved='dark';if(saved==='colour')saved='light'}catch(e){}
  setTheme(saved);
  button.addEventListener('click',function(){
   const next=body.dataset.theme==='dark'?'light':'dark';
