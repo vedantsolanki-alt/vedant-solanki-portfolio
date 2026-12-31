@@ -1184,6 +1184,43 @@ body[data-theme="dark"] .photo-caption span:last-child{color:#a9c4ff!important}
  .nav nav{gap:8px!important;font-size:9px!important}
 }
 
+
+/* Social links, interactive project details and certificate section */
+.actions .btn.social-instagram{background:transparent!important;color:#071936!important;border:1px solid #aebbd0!important}
+.actions .btn.social-instagram span{font-size:22px!important;line-height:1}
+body[data-theme="dark"] .actions .btn.social-instagram{background:transparent!important;color:#f1f5fa!important;border-color:#66778e!important}
+.project-details{background:transparent!important;border:0!important;cursor:pointer!important;font:inherit!important}
+.project-details:hover{opacity:.72!important}
+.project-modal{width:min(620px,calc(100% - 32px));max-height:min(82vh,760px);padding:0;border:1px solid #d9e0ea;border-radius:12px;background:#fff;color:#10213f;box-shadow:0 30px 100px rgba(4,15,35,.28)}
+.project-modal::backdrop{background:rgba(5,15,31,.68);backdrop-filter:blur(4px)}
+.modal-inner{position:relative;padding:clamp(24px,5vw,42px)}
+.modal-close{position:absolute;top:15px;right:18px;width:36px;height:36px;border:1px solid #dce3ed;border-radius:50%;background:#f7f9fc;color:#142443;font-size:24px;line-height:1;cursor:pointer}
+.project-modal .eyebrow{margin:0 0 12px;color:#1764df;font-size:10px;letter-spacing:1.5px}
+.project-modal h2{font:700 clamp(30px,5vw,42px)/1.08 Georgia,serif;letter-spacing:-1px;margin:0 35px 14px 0}
+.project-modal p{font-size:14px;line-height:1.7;color:#536078}
+.project-modal h3{font-size:14px;margin:24px 0 8px}
+.project-modal ul{padding-left:20px;color:#33435e;font-size:13px;line-height:1.85}
+.project-modal .modal-disclaimer{font-size:11px;border-left:3px solid #9bb7ed;padding:8px 12px;background:#f4f7fc}
+.modal-launch{display:inline-flex;margin-top:12px;padding:13px 18px;border-radius:26px;background:#071936;color:#fff!important;font-size:11px;font-weight:700;letter-spacing:.5px;text-decoration:none}
+body[data-theme="dark"] .project-modal{background:#182536;color:#f4f7fb;border-color:#42546a}
+body[data-theme="dark"] .project-modal p,body[data-theme="dark"] .project-modal ul{color:#d2dbe6}
+body[data-theme="dark"] .modal-close{background:#26374b;color:#fff;border-color:#52647a}
+body[data-theme="dark"] .project-modal .modal-disclaimer{background:#223249;color:#dce6f4;border-color:#8ab0ff}
+body[data-theme="dark"] .modal-launch{background:#f4f7fb;color:#071936!important}
+.certificates .section-head{align-items:end}
+.certificate-panel{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:22px;padding:28px;border:1px solid #dfe5ed;background:rgba(255,255,255,.72);margin-top:30px}
+.certificate-icon{width:56px;height:56px;display:grid;place-items:center;border-radius:50%;background:#eaf1ff;color:#1764df;font-size:26px}
+.certificate-panel h3{font:700 23px/1.2 Georgia,serif;margin:0 0 8px;color:#0b1d3c}
+.certificate-panel p{font-size:13px;line-height:1.7;color:#647087;margin:0;max-width:650px}
+.certificate-note{display:inline-block;margin-top:12px;font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#315b9f}
+.certificate-contact{font-size:10px;font-weight:700;letter-spacing:.6px;color:#1764df;text-decoration:none;white-space:nowrap;border-bottom:1px solid #9ab6ed;padding-bottom:5px}
+body[data-theme="dark"] .certificate-panel{background:#192738;border-color:#42546a}
+body[data-theme="dark"] .certificate-panel h3{color:#f2f6fb}
+body[data-theme="dark"] .certificate-panel p{color:#c6d1df}
+body[data-theme="dark"] .certificate-icon{background:#263a55;color:#a8c3ff}
+body[data-theme="dark"] .certificate-note{color:#a9c4ff}
+@media(max-width:760px){.certificate-panel{grid-template-columns:44px 1fr;gap:14px;padding:20px}.certificate-icon{width:42px;height:42px;font-size:20px}.certificate-contact{grid-column:2;justify-self:start}.project-modal{max-height:85vh}}
+
 </style>
 <meta name="google-site-verification" content="LSUb9ja288sYm6yfgVwlMjuMcKYj7pchk63dCqUHqvA">
 </head>
@@ -1197,7 +1234,7 @@ body[data-theme="dark"] .photo-caption span:last-child{color:#a9c4ff!important}
 <p class="hero-role">Founder & Owner <i>|</i> <strong>vr hub agency</strong></p>
 <p class="hero-tagline">Build. Lead. <span>Learn.</span></p>
 <p class="lead">I’m Vedant Solanki, Founder & Owner of <strong>vr hub agency</strong> in Vadodara, Gujarat. I work across business strategy, digital projects, client relationships and emerging technology.</p>
-<div class="actions"><a class="btn" href="#projects">View My Projects <span aria-hidden="true">→</span></a><a class="btn secondary" href="https://www.linkedin.com/in/vedant-s-3a8000357/" target="_blank" rel="noopener">Let’s Connect <span class="linkedin-mark" aria-hidden="true">in</span></a></div>
+<div class="actions"><a class="btn" href="#projects">View My Projects <span aria-hidden="true">→</span></a><a class="btn secondary" href="https://www.linkedin.com/in/vedant-s-3a8000357/" target="_blank" rel="noopener">LinkedIn <span class="linkedin-mark" aria-hidden="true">in</span></a><a class="btn social-instagram" href="https://www.instagram.com/vedant.solanki_/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">◎</span></a></div>
 <div class="hero-skills" aria-label="Core skills"><span><b aria-hidden="true">↗</b> Digital Marketing</span><span><b aria-hidden="true">&lt;/&gt;</b> Web Development</span><span><b aria-hidden="true">▦</b> AI & Technology</span><span><b aria-hidden="true">♧</b> Business Strategy</span><span><b aria-hidden="true">♙</b> Team Leadership</span></div>
 <a class="hero-scroll" href="#intro"><span class="scroll-line"></span><span class="scroll-mouse" aria-hidden="true">▯</span> Scroll Down</a>
 </div>
@@ -1213,8 +1250,8 @@ body[data-theme="dark"] .photo-caption span:last-child{color:#a9c4ff!important}
 <div class="project-grid">
 <article class="project-card primary"><div><span class="project-type">FOUNDER & OWNER · AGENCY</span><h3>vr hub agency</h3><p>A Vadodara-based agency bringing together business analysis, digital strategy, creative execution, website development and online growth services.</p></div><div class="project-actions"><a class="project-link" href="https://vrhub.agency" target="_blank" rel="noopener">VISIT AGENCY ↗</a><a class="project-link" href="https://www.instagram.com/vrhubagency_/" target="_blank" rel="noopener">INSTAGRAM ↗</a></div></article>
 <article class="project-card"><div><span class="project-type">DIGITAL PRODUCT CONCEPT</span><h3>Menu 365</h3><p>A digital menu concept for restaurants and food businesses, planned around QR menus, platform presence and a simple client experience.</p></div><div class="project-actions"><span class="project-link">IN DEVELOPMENT</span></div></article>
-<article class="project-card"><div><span class="project-type">AI CUSTOMER COMMUNICATION · PROTOTYPE</span><h3>Auto Reply 180</h3><p>A customer-response assistant concept for website chats, e-commerce queries, WhatsApp and Google Reviews, designed to help businesses manage conversations and review responses.</p></div><div class="project-actions"><a class="project-link" href="/auto-reply-180.html">VIEW PROJECT ↗</a></div></article>
-<article class="project-card primary"><div><span class="project-type">AI · WEBSITE SECURITY · PROTOTYPE</span><h3>AI Website Security Assistant</h3><p>A website security guidance concept that helps owners review essential protection areas and organise practical security recommendations.</p></div><div class="project-actions"><a class="project-link" href="/ai-website-security-assistant.html">VIEW PROJECT ↗</a></div></article>
+<article class="project-card"><div><span class="project-type">AI CUSTOMER COMMUNICATION · PROTOTYPE</span><h3>Auto Reply 180</h3><p>A customer-response assistant concept for website chats, e-commerce queries, WhatsApp and Google Reviews, designed to help businesses manage conversations and review responses.</p></div><div class="project-actions"><button class="project-link project-details" type="button" data-project="auto">PROJECT DETAILS +</button><a class="project-link" href="/auto-reply-180.html">OPEN INTERACTIVE DEMO ↗</a></div></article>
+<article class="project-card primary"><div><span class="project-type">AI · WEBSITE SECURITY · PROTOTYPE</span><h3>AI Website Security Assistant</h3><p>A website security guidance concept that helps owners review essential protection areas and organise practical security recommendations.</p></div><div class="project-actions"><button class="project-link project-details" type="button" data-project="security">PROJECT DETAILS +</button><a class="project-link" href="/ai-website-security-assistant.html">OPEN INTERACTIVE DEMO ↗</a></div></article>
 <article class="project-card"><div><span class="project-type">WEB PRESENCE · PERSONAL BRAND</span><h3>Vedant Solanki Portfolio</h3><p>This personal website — designed to present my work, projects, professional journey and evolving skills in one place.</p></div><div class="project-actions"><a class="project-link" href="https://vedantsolanki.vercel.app/">YOU ARE HERE ↗</a></div></article>
 </div></div></section>
 <section class="block wrap" id="skills"><p class="eyebrow">03 / CAPABILITIES</p><div class="section-head"><h2>What I bring<br><span>to the table.</span></h2></div>
@@ -1235,11 +1272,36 @@ body[data-theme="dark"] .photo-caption span:last-child{color:#a9c4ff!important}
 <article><time>2026 — PRESENT</time><div><h3>Bachelor of Computer Applications (BCA)</h3><p>BCA General · First Year at Sigma University, Vadodara. Currently building foundations in computing and software development.</p></div></article>
 <article><time>FOUNDER JOURNEY</time><div><h3>vr hub agency — Founder & Owner</h3><p>Building the agency through business planning, team leadership, client relationships and digital project execution.</p></div></article>
 </div></div></section>
-<section class="block wrap" id="contact"><div class="contact"><p class="eyebrow">05 / CONTACT</p><h2>Let's build something<br>worth <span>remembering.</span></h2><p>For collaborations, projects and professional conversations, connect with me.</p><div class="socials"><a class="social" href="https://www.linkedin.com/in/vedant-s-3a8000357/" target="_blank" rel="noopener"><small>LINKEDIN</small><strong>Connect professionally ↗</strong></a><a class="social" href="https://www.instagram.com/vedant.solanki_/" target="_blank" rel="noopener"><small>INSTAGRAM</small><strong>@vedant.solanki_ ↗</strong></a><a class="social" href="https://github.com/vedantsolanki-alt" target="_blank" rel="noopener"><small>GITHUB</small><strong>View my work ↗</strong></a></div><p>Email: <a href="mailto:vedantsolanki141@gmail.com">vedantsolanki141@gmail.com</a></p></div></section>
+<section class="block wrap certificates" id="certificates">
+<p class="eyebrow">05 / CERTIFICATES & CREDENTIALS</p>
+<div class="section-head"><h2>Learning backed<br><span>by action.</span></h2><p class="intro-copy">A place for verified certificates, course completions and professional learning records.</p></div>
+<div class="certificate-panel"><div class="certificate-icon" aria-hidden="true">↗</div><div><h3>Certificates coming soon</h3><p>I'm preparing this section for verified certificate documents. Only credentials with the original certificate or issuing details will be published here.</p><span class="certificate-note">No unverified certificate claims</span></div><a class="certificate-contact" href="mailto:vedantsolanki141@gmail.com?subject=Certificate%20for%20portfolio">SHARE A CERTIFICATE ↗</a></div>
+</section>
+<section class="block wrap" id="contact"><div class="contact"><p class="eyebrow">06 / CONTACT</p><h2>Let's build something<br>worth <span>remembering.</span></h2><p>For collaborations, projects and professional conversations, connect with me.</p><div class="socials"><a class="social" href="https://www.linkedin.com/in/vedant-s-3a8000357/" target="_blank" rel="noopener"><small>LINKEDIN</small><strong>Connect professionally ↗</strong></a><a class="social" href="https://www.instagram.com/vedant.solanki_/" target="_blank" rel="noopener"><small>INSTAGRAM</small><strong>@vedant.solanki_ ↗</strong></a><a class="social" href="https://github.com/vedantsolanki-alt" target="_blank" rel="noopener"><small>GITHUB</small><strong>View my work ↗</strong></a></div><p>Email: <a href="mailto:vedantsolanki141@gmail.com">vedantsolanki141@gmail.com</a></p></div></section>
+<dialog class="project-modal" id="projectModal" aria-labelledby="projectModalTitle"><div class="modal-inner"><button class="modal-close" type="button" aria-label="Close project details">×</button><p class="eyebrow" id="projectModalType">PROJECT DETAILS</p><h2 id="projectModalTitle">Project title</h2><p id="projectModalDescription"></p><h3>What the demo includes</h3><ul id="projectModalFeatures"></ul><p class="modal-disclaimer" id="projectModalNote"></p><a class="modal-launch" id="projectModalLink" href="#">OPEN INTERACTIVE DEMO ↗</a></div></dialog>
 </main>
 <footer class="wrap"><a class="brand" href="#home">VEDANT<span>.</span></a><span>© <span id="year"></span> VEDANT SOLANKI</span><span>VADODARA, GUJARAT, INDIA</span></footer>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
+
+const projectDetails={
+ auto:{type:"AI CUSTOMER COMMUNICATION · INTERACTIVE CONCEPT",title:"Auto Reply 180",description:"A unified response workspace concept for businesses that want to organise customer conversations and review replies across multiple channels.",features:["Switch between website/store chat, WhatsApp and Google Review sample scenarios.","Generate a professional response draft based on the selected example.","Flag negative feedback so a business owner can review it before responding.","Enter website, store and review links to demonstrate a source setup flow."],note:"This is a front-end prototype. It does not connect to live WhatsApp, Google Reviews, e-commerce stores or an AI backend. Live operation requires official API access, authorization, secure storage and a deployed service.",link:"/auto-reply-180.html"},
+ security:{type:"WEBSITE SECURITY · GUIDED CHECKLIST",title:"AI Website Security Assistant",description:"A guided security-awareness tool that helps a website owner organise a first-pass review and understand common protection areas.",features:["Enter a website address to create a tailored checklist heading.","Review HTTPS, security headers, authentication, software updates, backups and data permissions.","Use the checklist as a planning aid for a properly authorised professional assessment.","Understand the difference between a checklist and a verified vulnerability scan."],note:"This prototype does not scan a live website, test vulnerabilities or certify security. A real assessment needs written authorization, secure scanning infrastructure and expert validation.",link:"/ai-website-security-assistant.html"}
+};
+const projectModal=document.getElementById('projectModal');
+document.querySelectorAll('.project-details').forEach(button=>button.addEventListener('click',()=>{
+ const item=projectDetails[button.dataset.project];if(!item)return;
+ document.getElementById('projectModalType').textContent=item.type;
+ document.getElementById('projectModalTitle').textContent=item.title;
+ document.getElementById('projectModalDescription').textContent=item.description;
+ document.getElementById('projectModalFeatures').innerHTML=item.features.map(x=>'<li>'+x+'</li>').join('');
+ document.getElementById('projectModalNote').textContent=item.note;
+ document.getElementById('projectModalLink').href=item.link;
+ if(typeof projectModal.showModal==='function')projectModal.showModal();else projectModal.setAttribute('open','');
+}));
+document.querySelector('.modal-close').addEventListener('click',()=>projectModal.close());
+projectModal.addEventListener('click',event=>{if(event.target===projectModal)projectModal.close()});
+
 (function(){
  const button=document.getElementById('themeToggle');
  const body=document.body;
